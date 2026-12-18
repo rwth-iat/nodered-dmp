@@ -73,3 +73,9 @@ tests/
 ├── fixtures/              # real AAS server responses used as mock data
 └── artifacts/             # generated flow output (gitignored)
 ```
+
+## Funding
+
+<p align="center">
+  <img src="docs/images/funding-logo.png" alt="Funded by the European Union – NextGenerationEU." width="400">
+</p>
